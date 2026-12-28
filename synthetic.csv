@@ -1,0 +1,5 @@
+trial_id,revision,condition,input_g,collected_g,remaining_g,escaped_g,elapsed_s,outcome,notes
+DEMO-1,R0,dry-100g-spread,100,80,15,5,12,complete,synthetic
+DEMO-2,R0,dry-100g-spread,100,60,30,10,16,complete,synthetic
+DEMO-3,R0,dry-100g-spread,100,20,78,2,6,jam,synthetic early stop
+DEMO-4,R0,dry-100g-spread,100,85,5,5,11,complete,synthetic missing mass
